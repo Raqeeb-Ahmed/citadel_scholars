@@ -22,4 +22,7 @@ footer p { margin: 0; }
 .docs li { margin: 0; border-bottom: 1px solid #d9dee7; padding: 16px 0; }
 .docs a { font-size: 1.2rem; }
 .docs p { margin: 4px 0 0; }
+.notice { border: 2px solid var(--brass); background: #fbf7ec; padding: 20px 24px; margin: 24px 0; }
+.notice h2 { margin-top: 0; }
+.notice p:last-child { margin-bottom: 0; }
 @media (max-width: 480px) { .brand { align-items: flex-start; flex-direction: column; } }
